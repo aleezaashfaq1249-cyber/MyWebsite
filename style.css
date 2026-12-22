@@ -1,0 +1,35 @@
+<style>
+body {
+  background-image: url('smog.png');
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+  font-family: Verdana;
+}
+h1 {
+  color: white;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+.nav a {
+  display: inline-block;
+  padding: 10px 15px;
+  color: white;
+  background-color: #333333;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  background-color: red;
+  color: white;
+}
+.content-box {
+  background-color: white;
+  border: 2px solid #333333;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 8px;
+}
+</style>
